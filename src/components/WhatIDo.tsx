@@ -87,22 +87,22 @@ const WhatIDo = () => {
             <div className="what-corner"></div>
 
             <div className="what-content-in">
-              <h3>FRONTEND</h3>
-              <h4>Building Interactive UIs</h4>
+              <h3>DEVSECOPS & CI/CD</h3>
+              <h4>Secure Pipeline Integration</h4>
               <p>
-                Crafting performant, responsive interfaces with modern frameworks.
-                From SPAs to micro-frontends, I deliver pixel-perfect experiences.
+                Integrated SAST, SCA, and DAST into GitLab CI/Jenkins pipelines for microservices using SonarQube and OWASP ZAP, preventing 76 high-severity vulnerabilities before production. Strengthened secure SDLC through OWASP-based assessments, threat modelling, and remediation collaboration with engineering teams.
               </p>
               <h5>Skillset & tools</h5>
               <div className="what-content-flex">
-                <div className="what-tags">React.js</div>
-                <div className="what-tags">Angular</div>
-                <div className="what-tags">Next.js</div>
-                <div className="what-tags">TypeScript</div>
-                <div className="what-tags">JavaScript</div>
-                <div className="what-tags">Material UI</div>
-                <div className="what-tags">HTML5</div>
-                <div className="what-tags">CSS3</div>
+                <div className="what-tags">GitLab CI</div>
+                <div className="what-tags">Jenkins</div>
+                <div className="what-tags">SonarQube</div>
+                <div className="what-tags">OWASP ZAP</div>
+                <div className="what-tags">SAST</div>
+                <div className="what-tags">SCA</div>
+                <div className="what-tags">DAST</div>
+                <div className="what-tags">Threat Modelling</div>
+                <div className="what-tags">OWASP Top 10</div>
               </div>
               <div className="what-arrow"></div>
             </div>
@@ -126,22 +126,25 @@ const WhatIDo = () => {
             </div>
             <div className="what-corner"></div>
             <div className="what-content-in">
-              <h3>BACKEND</h3>
-              <h4>Scalable Server Architecture</h4>
+              <h3>CLOUD SECURITY & COMPLIANCE</h3>
+              <h4>Secure Infrastructure-as-Code</h4>
               <p>
-                Designing robust APIs and microservices. From CMS platforms to
-                complex business logic, I build backends that scale.
+                Developed secure Terraform modules and GitOps workflows across AWS/Azure and Kubernetes environments, reducing misconfigurations and eliminating configuration drift. Strengthened container security, secrets management, Zero Trust controls, and disaster recovery readiness while supporting ISO 27001 audit alignment.
               </p>
               <h5>Skillset & tools</h5>
               <div className="what-content-flex">
-                <div className="what-tags">Node.js</div>
-                <div className="what-tags">NestJS</div>
-                <div className="what-tags">Express.js</div>
-                <div className="what-tags">MongoDB</div>
-                <div className="what-tags">PostgreSQL</div>
-                <div className="what-tags">REST APIs</div>
-                <div className="what-tags">Microservices</div>
-                <div className="what-tags">Python</div>
+                <div className="what-tags">Terraform</div>
+                <div className="what-tags">AWS</div>
+                <div className="what-tags">Azure</div>
+                <div className="what-tags">Kubernetes</div>
+                <div className="what-tags">Docker</div>
+                <div className="what-tags">Argo CD</div>
+                <div className="what-tags">Trivy</div>
+                <div className="what-tags">HashiCorp Vault</div>
+                <div className="what-tags">CSPM</div>
+                <div className="what-tags">Zero Trust</div>
+                <div className="what-tags">AWS Backup</div>
+                <div className="what-tags">ISO 27001</div>
               </div>
               <div className="what-arrow"></div>
             </div>

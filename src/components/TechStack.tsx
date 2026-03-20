@@ -13,14 +13,28 @@ import {
 
 const textureLoader = new THREE.TextureLoader();
 const imageUrls = [
-  "/images/react2.webp",
-  "/images/next2.webp",
-  "/images/node2.webp",
-  "/images/express.webp",
-  "/images/mongo.webp",
-  "/images/mysql.webp",
-  "/images/typescript.webp",
-  "/images/javascript.webp",
+  "/images/AWS.png",
+  "/images/Azure.png",
+  "/images/Terraform.png",
+  "/images/Docker.png",
+  "/images/Kubernetes.png",
+  "/images/K8.png",
+  "/images/GitOps.png",
+  "/images/Jenkins.png",
+  "/images/Jira.png",
+  "/images/sonarqube.png",
+  "/images/Trivy.png",
+  "/images/Vault.png",
+  "/images/Argo CD.png",
+  "/images/CSPM.png",
+  "/images/AWS security HUB.png",
+  "/images/Synk.png",
+  "/images/DevOps.png",
+  "/images/ISO.png",
+  "/images/OWASP.png",
+  "/images/prometheus.png",
+  "/images/Helm.png",
+  "/images/grafana.png",
 ];
 const textures = imageUrls.map((url) => textureLoader.load(url));
 

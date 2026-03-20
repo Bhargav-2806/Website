@@ -6,11 +6,7 @@ const About = () => {
       <div className="about-me">
         <h3 className="title">About Me</h3>
         <p className="para">
-          Full Stack Developer with 4+ years of experience building scalable web
-          applications using React.js, Angular, Next.js, Node.js, and NestJS. Skilled
-          in microservices architecture, CMS development, and low-code platforms.
-          Passionate about creating high-performance, production-ready solutions
-          from concept to deployment.
+          Cybersecurity professional with 3+ years of experience in DevSecOps, cloud security, and application security. Specialized in securing large-scale e-commerce platforms with expertise in Zero Trust Architecture, infrastructure-as-code security, and CI/CD pipeline integration. Holds MSc in Cybersecurity Management, AWS Cloud Practitioner certification, and AI Security & Governance certification. Fluent in English (C1) and German (A2).
         </p>
       </div>
     </div>

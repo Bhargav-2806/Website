@@ -5,34 +5,34 @@ import { MdArrowBack, MdArrowForward } from "react-icons/md";
 
 const projects = [
   {
-    title: "Solid Starters",
-    category: "Low-Code Platform",
-    tools: "Angular, Next.js, NestJS, MongoDB",
-    image: "/images/Solidx.png",
+    title: "CI Pipeline",
+    category: "DevSecOps",
+    tools: "GitLab CI, Jenkins, SonarQube, OWASP ZAP",
+    image: "/images/0-Jenkins.png",
   },
   {
-    title: "Radix",
-    category: "E-Commerce",
-    tools: "Angular, Next.js, NestJS, CMS",
-    image: "/images/radix.png",
+    title: "Vulnerability Management",
+    category: "Security Assessment",
+    tools: "SonarQube, Burp Suite, Nessus",
+    image: "/images/1-Sonarqube Dashboard.png",
   },
   {
-    title: "Bond Cancellation",
-    category: "Import-Export Automation",
-    tools: "Angular, Next.js, NestJS, Workflows",
-    image: "/images/bond.png",
+    title: "Risk Management",
+    category: "Governance",
+    tools: "JIRA, Threat Modelling, OWASP Top 10",
+    image: "/images/2-Jira.png",
   },
   {
-    title: "Sapphire",
-    category: "CRM Platform",
-    tools: "AngularJS, NestJS, PostgreSQL",
-    image: "/images/sapphire.png",
+    title: "CSPM",
+    category: "Cloud Security",
+    tools: "AWS SecurityHub, Terraform, ISO 27001",
+    image: "/images/3-AWS SecurityHub.png",
   },
   {
-    title: "Mpro",
-    category: "Insurance Platform",
-    tools: "React.js, Node.js, Microservices",
-    image: "/images/Maxlife.png",
+    title: "Monitoring & Observability (SRE)",
+    category: "Infrastructure",
+    tools: "Grafana, Prometheus, AWS CloudWatch",
+    image: "/images/4-Grafana.png",
   },
 ];
 
@@ -109,7 +109,7 @@ const Work = () => {
                           {project.category}
                         </p>
                         <div className="carousel-tools">
-                          <span className="tools-label">Tools & Features</span>
+                          <span className="tools-label">Tools</span>
                           <p>{project.tools}</p>
                         </div>
                       </div>
